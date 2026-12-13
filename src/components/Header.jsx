@@ -10,7 +10,7 @@ export default function Header({ currency, setCurrency, theme, setTheme }) {
         <p className="muted text-xs font-bold uppercase tracking-wider">Smart Trip</p>
         <h1 className="m-0 text-xl font-bold">{state.trip.title}</h1>
       </div>
-      <div aria-live="polite" className="rounded-xl bg-blue-50 px-3 py-2 text-sm dark:bg-slate-800">
+      <div aria-live="polite" className="budget-summary rounded-xl bg-blue-50 px-3 py-2 text-sm dark:bg-slate-800">
         <span className="muted">Trip spend</span>{' '}
         <strong>{formatCurrency(totals.cost, currency)}</strong>
         <span className="muted"> / {formatCurrency(state.trip.budget, currency)}</span>

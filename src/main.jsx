@@ -5,14 +5,18 @@ import App from './App.jsx'
 import { TripProvider } from './context/TripProvider.jsx'
 import { worker } from './mocks/browser'
 
-if (import.meta.env.DEV) {
-  worker.start({ onUnhandledRequest: 'bypass' })
+async function startApplication() {
+  if (import.meta.env.DEV) {
+    await worker.start({ onUnhandledRequest: 'bypass' })
+  }
+
+  createRoot(document.getElementById('root')).render(
+    <StrictMode>
+      <TripProvider>
+        <App />
+      </TripProvider>
+    </StrictMode>,
+  )
 }
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <TripProvider>
-      <App />
-    </TripProvider>
-  </StrictMode>,
-)
+startApplication()

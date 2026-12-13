@@ -28,7 +28,9 @@ export default function DayColumn({ day, state, currency, visibleActivities, onR
         {editing ? (
           <InlineEditor value={day.title} label="Day title" onSave={(title) => { onRename(day.id, title); setEditing(false) }} onCancel={() => setEditing(false)} />
         ) : (
-          <button type="button" onClick={() => setEditing(true)} className="w-full text-left text-base font-bold" aria-label={`Rename ${day.title}`}>{day.title}</button>
+          <h2 className="m-0 text-base font-bold">
+            <button type="button" onClick={() => setEditing(true)} className="w-full text-left" aria-label={`Rename ${day.title}`}>{day.title}</button>
+          </h2>
         )}
         <div className="muted mt-1 flex justify-between text-xs">
           <span>{formatDuration(rollups.duration)}</span>
