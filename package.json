@@ -1,0 +1,37 @@
+{
+  "name": "assignment3ui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src --max-warnings=0",
+    "preview": "vite preview",
+    "format": "prettier --write \"**/*.{js,jsx,json,css,md}\"",
+    "seed": "node scripts/seedData.js"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "msw": "^3.0.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-window": "^2.5.6",
+    "tailwindcss": "^4.3.5",
+    "uuid": "^14.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "oxlint": "^1.94.0",
+    "prettier": "^3.10.2",
+    "vite": "^8.4.0"
+  }
+}
