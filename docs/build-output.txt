@@ -1,0 +1,2 @@
+Run npm run build to generate production code-split chunks.
+Capture the terminal build table and dist screenshot here or in docs/build-output.png.
